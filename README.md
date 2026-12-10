@@ -5,6 +5,8 @@
 
 This project explores automated anonymization of German customer communication data through Named Entity Recognition (NER). It combines synthetic data generation, fine-tuned language models, and comprehensive evaluation metrics to build a robust and privacy-compliant anonymization pipeline.
 
+📄 **Paper:** [Privacy-Preserving Anonymization of German Energy-Retail Customer Emails (PDF)](paper/DAIA-EON_Paper.pdf)
+
 ---
 
 ## 📘 Project Description
@@ -119,7 +121,7 @@ This project was developed as part of the "Data Analytics in Applications" cours
 - **Anna-Maria Geist** ([AnnaGhost2713](https://github.com/AnnaGhost2713)) 
 - **Moritz Gärtner** ([moritzgaertner](https://github.com/moritzgaertner)) 
 - **Timon Martens** ([timonmartens](https://https://github.com/timonmartens)) 
-- **Nicholas Hecker** ([ThisIsWallE](https://github.com/ThisIsWallE)) 
+- **Nicolas Hecker** ([ThisIsWallE](https://github.com/ThisIsWallE)) 
 
 Special thanks to our mentors at **E.ON** for their feedback and data support.
 

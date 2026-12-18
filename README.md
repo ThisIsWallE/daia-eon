@@ -23,6 +23,12 @@ This project was developed in collaboration with **E.ON** as part of the univers
 
 ---
 
+## 🔒 Data Notice
+
+The emails in this repository do **not** contain real personal data. Before the data was added to this repository, all personally identifiable information in the source emails (names, addresses, contract and account numbers, IBANs, phone numbers, email addresses, etc.) was replaced with synthetic values generated with [Faker](https://faker.readthedocs.io/). This is why the folder is named `golden_dataset_pseudonymized`: it holds the email texts *before* our anonymization pipeline was applied, with the PII already pseudonymized. See [`data/original/README.md`](data/original/README.md) for details.
+
+---
+
 ## 📂 Repository Structure
 
 ```bash
@@ -32,8 +38,10 @@ This project was developed in collaboration with **E.ON** as part of the univers
 │   └── old_workbooks
 ├── data
 │   ├── excel_manual_labeling
-│   ├── golden_dataset_anonymized
 │   ├── original
+│   │   ├── golden_dataset_pseudonymized
+│   │   ├── golden_dataset_anonymized_granular
+│   │   └── ...
 │   ├── synthetic
 │   └── testing_gemini_mode
 ├── notebooks
